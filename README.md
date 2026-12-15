@@ -17,3 +17,8 @@ so they are not test accuracy.
 2. Open `Bayesian_Multiview_Clustering.ipynb` and run all cells.
 
 Report: `research paper .pdf`
+## Note on extra figures
+
+`graphA_bayes_vs_fcm.png`, `graphB_multiview.png` and `graphC_everything.png`
+come from an earlier study with a different setup (four joined features, and
+additional methods). They are not part of the three-method comparison above.
