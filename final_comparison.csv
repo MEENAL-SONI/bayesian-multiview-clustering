@@ -1,0 +1,4 @@
+Algorithm,ACC,ARI,Convergence,View Consistency
+MV-FCM,0.9152046783625731,0.7928369051321087,43 iterations; objective history recorded,0.7020036452162688
+MV-Bayesian GMM,0.97953216374269,0.9450459029397043,71 VI iterations; ELBO history recorded,0.7953703625966173
+MV-Bayesian FCM,0.8976608187134503,0.7574581882702882,4 chains; max centre R-hat=1.020; min centre bulk ESS=229,0.728298273134155
